@@ -2,7 +2,7 @@ Welcome to the Starbound-Mod wiki!
 
 How do I install the mod?
 This mod requires a mod to work. Funny, right?
-First, head over to the releases [page](https://github.com/AndroidUser97/Starbound-Mod/releases) and download "Alpaca.zip" and xbawks.zip. You could clone the repo if you also desire.
+First, head over to the releases [page](https://github.com/AndroidUser97/Starbound-Mod/releases) and download "Alpaca.zip" and "xbawks.zip". You could clone the repo if you also desire.
 
 1. Extract Files (I am not going to tell you how to do this, figure it out.)
 2. Move the folders into the "mods" folder.
